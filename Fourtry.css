@@ -1,0 +1,94 @@
+body {
+  color: rgb(24, 13, 3);
+  background-color: rgba(248, 237, 217, 0.874);
+  }
+   header{
+    padding: 0.1px;
+    font-family: Big Caslon;
+    font-size: 300%;
+    line-height: 20px;
+    text-align: center;
+    color: #3a2f0c;
+    width: 100%;
+    background-color: #bbb3a983;
+    font-feature-settings: "smcp", "zero";
+}
+header a{
+  color: #3a2f0c;
+}
+.topnav{
+  width: 100%;
+}
+.topnav a {
+    float: left;
+    color: #3a2f0c;
+    text-align: center;
+    padding: 1.5% 1.5%;
+    text-decoration: none;
+    font-size: 25px;
+    width: 22%;
+  }
+  .topnav a:hover {
+    background-color: rgba(212, 193, 157, 0.874);
+    color: rgb(71, 63, 51);
+  }
+  .topnav a.active {
+    background-color: #5a4539;
+    color: white;
+  }
+  .info {
+    
+    margin-top: 7%;
+    color: #5a4539;
+    text-align:center;
+    text-indent: 30px;
+    margin-right: 20px;
+    font-size: 24px;
+    font-family: Apple Chancery;
+}
+ol {
+	list-style-type: none; 
+	counter-reset: num;
+}
+
+ol li:before {
+	content: counter(num); 
+	counter-increment: num;
+	display: inline-block;
+	width: 50px;
+	height: 50px;
+	color: #5a4539;
+	border-radius: 50%;
+  font-size: 40px;
+	border: 1px solid #5a4539;
+}
+   .recipe1 {
+       color: #3a2f0c;
+       text-align: center;
+       padding: 20px 20px;
+       text-decoration: none;
+       font-size: 25px;
+       background-color: rgba(193, 173, 137, 0.39);
+       border-radius: 25px;
+     }
+     .recipe2 {
+      color: #3a2f0c;
+      text-align: center;
+      padding: 20px 20px;
+      text-decoration: none;
+      font-size: 25px;
+    }
+     .pic{
+      margin-top: 3%;
+      width: 500px;
+      border-radius: 25px;
+     }     
+     footer {
+      line-height: 3.8;
+      text-align: center;
+      width:100%;
+      height: 60px;
+      background-color: #443b29b7;
+      color: rgba(248, 237, 217, 0.874);
+      border-radius: 15px;
+    }

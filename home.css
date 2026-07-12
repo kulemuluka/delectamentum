@@ -1,0 +1,57 @@
+body {
+    background-image: url(nood.png);
+    background-size: 100%;}
+.wel{
+    font-size: 50%;
+    font-feature-settings:normal;
+    color:antiquewhite;
+    font-weight: lighter;}
+header{ 
+    color: rgb(24, 13, 3);
+    padding: 0.1px;
+    font-weight: bold;
+    font-family: Big Caslon;
+    font-size: 440%;
+    line-height: 80px;
+    text-align: center;
+    width: 100%;
+    font-feature-settings: "smcp", "zero";}
+.topnav{
+  width: 100%;
+  line-height:20px ;}
+.topnav a {
+    float: left;
+    color: rgb(24, 13, 3);
+    text-align: center;
+    padding: 1.5% 1.5%;
+    text-decoration: none;
+    font-size: 30px;
+    width: 22%;}
+  .topnav a:hover {
+    background: radial-gradient(circle,rgba(24, 13, 3, 0.237) 50%, transparent) 100%;
+    padding: 1.35% 1.35%;
+    width: 21.95%;
+    border-style: solid;
+    color: rgb(24, 13, 3);}
+  .info {
+    background: radial-gradient(circle,rgba(24, 13, 3, 0.557) 10%, transparent) 100%;
+    line-height: 35px;
+    font-feature-settings:normal;
+    color:antiquewhite;
+    margin-bottom: 1%;
+    text-align:center;
+    text-indent: 30px;
+    margin-right: 20px;
+    padding-right: 14%;
+    padding-left: 14%;
+    font-weight: 100;
+    font-size: 22px;
+    font-family: Apple Chancery;}
+  .hre{
+    color: antiquewhite;}
+  footer {
+    margin-top: 8%;
+    line-height: 5;
+    text-align: center;
+    color: rgb(24, 13, 3);
+    font-size: 17px;}

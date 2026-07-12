@@ -1,0 +1,62 @@
+body { color: rgb(24, 13, 3);
+  background-color: rgba(248, 237, 217, 0.874);}
+header{ padding: 0.1px;
+  font-family: Big Caslon;
+  font-size: 300%;
+  line-height: 20px;
+  text-align: center;
+  color: #3a2f0c;
+  width: 100%;
+  background-color: #bbb3a983;
+  font-feature-settings: "smcp", "zero";}
+header a{color: #3a2f0c;}
+.topnav{width: 100%;}
+.topnav a {  float: left;
+  color: #3a2f0c;
+  text-align: center;
+  padding: 1.5% 1.5%;
+  text-decoration: none;
+  font-size: 25px;
+  width: 22%;}
+.topnav a:hover { background-color: rgba(212, 193, 157, 0.874);
+  color: rgb(71, 63, 51);}
+.topnav a.active {  background-color: #5a4539;
+  color: white;}
+.info {    margin-top: 5%;
+    color: #5a4539;
+    text-align:center;
+    text-indent: 30px;
+    margin-right: 20px;
+    font-weight: 200;
+    font-size: 22px;
+    font-family: Apple Chancery;}
+
+table{
+  width: 100%;
+  }
+  tr{
+    text-align: right;
+  }
+.songs{  
+  margin-left: 25%;
+  color: rgba(250, 235, 215, 0.811);
+  border-radius: 25px;
+  text-align: center;
+  width: 400px;
+  padding: 2%;
+  padding-bottom: 7%;
+  background-color: #5a4539d2;}
+iframe{  
+  margin-right: 25%;
+  border-radius: 25px;
+  text-align: center;
+  padding: 10%;
+  background-color: #5a4539d2;}
+footer {  line-height: 3.8;
+  text-align: center;
+  width:100%;
+  height: 60px;
+  background-color: #5a4539;
+  color: rgba(248, 237, 217, 0.874);
+  border-top: #3a2f0c;
+  border-radius: 15px;}
